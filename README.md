@@ -15,7 +15,7 @@ pip install -r requirements.txt
 Run the following command in the project directory:
 
 ```bash
-python app.py
+python3 app.py
 ```
 
 ## Accessing the App
